@@ -3,7 +3,7 @@
 To get the correct server base url value access an extension on your request.
 
 ```swift
-let baseUrl: URL = req.serverUrl()
+let baseUrl: URL = req.serverURL()
 ```
 
 ### Configuration
